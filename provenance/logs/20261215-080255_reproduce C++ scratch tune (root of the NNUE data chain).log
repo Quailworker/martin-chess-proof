@@ -1,0 +1,58 @@
+# cmd: nice -n 10 .venv/bin/python tools/tune.py data_tune/zurichess.txt --start data_tune/weights_scratch_start.json --K 1.5 --l2 0 --freeze 528-549 --iters 5000 --out provenance/repro/weights_scratch_repro.json
+# cwd: /home/quail/Projects/chessbot
+# start: 2026-12-15T08:02:56.070878+11:00
+1185574 unique positions (1s)
+features (1185574, 550), nnz 30075530 (22s)
+K = 1.500  start: train 0.068340  val 0.066100
+iter   100  train 0.055668  val 0.053587
+iter   200  train 0.055360  val 0.053284
+iter   300  train 0.055235  val 0.053157
+iter   400  train 0.055170  val 0.053093
+iter   500  train 0.055132  val 0.053056
+iter   600  train 0.055107  val 0.053034
+iter   700  train 0.055090  val 0.053018
+iter   800  train 0.055077  val 0.053007
+iter   900  train 0.055067  val 0.052998
+iter  1000  train 0.055058  val 0.052991
+iter  1100  train 0.055052  val 0.052985
+iter  1200  train 0.055047  val 0.052980
+iter  1300  train 0.055042  val 0.052977
+iter  1400  train 0.055039  val 0.052974
+iter  1500  train 0.055036  val 0.052971
+iter  1600  train 0.055034  val 0.052969
+iter  1700  train 0.055032  val 0.052968
+iter  1800  train 0.055030  val 0.052966
+iter  1900  train 0.055029  val 0.052965
+iter  2000  train 0.055028  val 0.052964
+iter  2100  train 0.055027  val 0.052964
+iter  2200  train 0.055026  val 0.052963
+iter  2300  train 0.055026  val 0.052962
+iter  2400  train 0.055025  val 0.052962
+iter  2500  train 0.055025  val 0.052961
+iter  2600  train 0.055025  val 0.052961
+iter  2700  train 0.055024  val 0.052961
+iter  2800  train 0.055024  val 0.052961
+iter  2900  train 0.055024  val 0.052960
+iter  3000  train 0.055039  val 0.052992
+iter  3100  train 0.055023  val 0.052960
+iter  3200  train 0.055023  val 0.052959
+iter  3300  train 0.055023  val 0.052959
+iter  3400  train 0.055047  val 0.052973
+iter  3500  train 0.055023  val 0.052959
+iter  3600  train 0.055029  val 0.052959
+iter  3700  train 0.055022  val 0.052959
+iter  3800  train 0.055023  val 0.052960
+iter  3900  train 0.055022  val 0.052958
+iter  4000  train 0.055022  val 0.052958
+iter  4100  train 0.055022  val 0.052958
+iter  4200  train 0.055022  val 0.052958
+iter  4300  train 0.055022  val 0.052958
+iter  4400  train 0.055042  val 0.052971
+iter  4500  train 0.055022  val 0.052958
+iter  4600  train 0.055022  val 0.052958
+iter  4700  train 0.055021  val 0.052958
+iter  4800  train 0.055021  val 0.052958
+iter  4900  train 0.055022  val 0.052957
+iter  5000  train 0.055032  val 0.052975
+saved provenance/repro/weights_scratch_repro.json: val mse 0.066100 -> 0.052957  (554s)
+# end: 2026-12-15T08:12:10.336952+11:00  exit 0

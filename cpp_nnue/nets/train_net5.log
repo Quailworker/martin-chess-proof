@@ -1,0 +1,22 @@
+positions 210,989,112 (train 206,769,330, val 4,219,782) device cuda
+epoch   1  train 0.008059  val 0.008293  76s
+epoch   2  train 0.007491  val 0.008214  157s
+epoch   3  train 0.007465  val 0.008204  232s
+epoch   4  train 0.007456  val 0.008193  309s
+epoch   5  train 0.007448  val 0.008170  387s
+epoch   6  train 0.007440  val 0.008158  463s
+epoch   7  train 0.007430  val 0.008152  540s
+epoch   8  train 0.007419  val 0.008170  618s
+epoch   9  train 0.007407  val 0.008115  695s
+epoch  10  train 0.007394  val 0.008084  773s
+epoch  11  train 0.007381  val 0.008086  852s
+epoch  12  train 0.007368  val 0.008087  930s
+epoch  13  train 0.007356  val 0.008052  1005s
+epoch  14  train 0.007345  val 0.008029  1083s
+epoch  15  train 0.007419  val 0.008123  quant 1160s
+epoch  16  train 0.007414  val 0.008128  quant 1241s
+epoch  17  train 0.007410  val 0.008119  quant 1316s
+epoch  18  train 0.007407  val 0.008114  quant 1392s
+epoch  19  train 0.007405  val 0.008124  quant 1469s
+epoch  20  train 0.007405  val 0.008088  quant 1545s
+final val (quantised W1) 0.008088

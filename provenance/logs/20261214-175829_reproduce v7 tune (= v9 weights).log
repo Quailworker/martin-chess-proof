@@ -1,0 +1,7 @@
+# cmd: bash provenance/reproduce_v7.sh
+# cwd: /home/quail/Projects/chessbot
+# start: 2026-12-14T17:58:29.528568+11:00
+Preparing worktree (detached HEAD 357b45a)
+HEAD is now at 357b45a v7 features: outposts, hanging pieces, safe checks, passer king distance, king-attack table (weights 0 = v6)
+provenance/reproduce_v7.sh: line 11: cargo: command not found
+# end: 2026-12-14T17:58:29.840298+11:00  exit 127

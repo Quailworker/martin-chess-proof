@@ -1,0 +1,5 @@
+data_tune/zurichess/
+data_tune/zurichess.txt
+__pycache__/
+*.pyc
+tune_failed.log

@@ -1,0 +1,42 @@
+# cmd: bash provenance/reproduce_v7.sh
+# cwd: /home/quail/Projects/chessbot
+# start: 2026-12-14T18:26:13.735630+11:00
+Preparing worktree (detached HEAD 357b45a)
+HEAD is now at 357b45a v7 features: outposts, hanging pieces, safe checks, passer king distance, king-attack table (weights 0 = v6)
+warning: value assigned to `i` is never read
+  --> src/main.rs:25:17
+   |
+25 |     let mut i = 1;
+   |                 ^ this value is reassigned later and never used
+...
+32 |         i = end;
+   |         ------- `i` is overwritten here before the previous value is read
+   |
+   = note: `#[warn(unused_assignments)]` (part of `#[warn(unused)]`) on by default
+
+1185574 unique positions (4s)
+features (1185574, 528), nnz 30075530 (59s)
+K = 1.500  start: train 0.056310  val 0.054223
+iter   100  train 0.055091  val 0.053009
+iter   200  train 0.055065  val 0.052990
+iter   300  train 0.055057  val 0.052982
+iter   400  train 0.055052  val 0.052977
+iter   500  train 0.055047  val 0.052974
+iter   600  train 0.055044  val 0.052971
+iter   700  train 0.055041  val 0.052969
+iter   800  train 0.055038  val 0.052968
+iter   900  train 0.055036  val 0.052967
+iter  1000  train 0.055034  val 0.052965
+iter  1100  train 0.055033  val 0.052964
+iter  1200  train 0.055031  val 0.052964
+iter  1300  train 0.055030  val 0.052963
+iter  1400  train 0.055029  val 0.052962
+iter  1500  train 0.055029  val 0.052964
+iter  1600  train 0.055029  val 0.052961
+iter  1700  train 0.055029  val 0.052963
+iter  1800  train 0.055027  val 0.052960
+iter  1900  train 0.055026  val 0.052960
+iter  2000  train 0.055027  val 0.052960
+saved /home/quail/Projects/chessbot/provenance/repro/weights_v7_repro.json: val mse 0.054223 -> 0.052960  (872s)
+REPRODUCED: IDENTICAL weights (0 of 1056 differ)
+# end: 2026-12-14T18:42:14.728809+11:00  exit 0

@@ -1,0 +1,24 @@
+1185574 unique positions (7s)
+features (1185574, 479), nnz 27054076 (90s)
+K = 1.500  start: train 0.057270  val 0.055215
+iter   100  train 0.056280  val 0.054197
+iter   200  train 0.056270  val 0.054184
+iter   300  train 0.056266  val 0.054181
+iter   400  train 0.056264  val 0.054179
+iter   500  train 0.056261  val 0.054177
+iter   600  train 0.056260  val 0.054176
+iter   700  train 0.056258  val 0.054175
+iter   800  train 0.056257  val 0.054174
+iter   900  train 0.056257  val 0.054173
+iter  1000  train 0.056256  val 0.054173
+iter  1100  train 0.056256  val 0.054173
+iter  1200  train 0.056255  val 0.054172
+iter  1300  train 0.056255  val 0.054172
+iter  1400  train 0.056255  val 0.054172
+iter  1500  train 0.056255  val 0.054172
+iter  1600  train 0.056255  val 0.054172
+iter  1700  train 0.056255  val 0.054172
+iter  1800  train 0.056255  val 0.054171
+iter  1900  train 0.056255  val 0.054172
+iter  2000  train 0.056255  val 0.054171
+saved data_tune/weights_v6.json: val mse 0.055215 -> 0.054171  (785s)

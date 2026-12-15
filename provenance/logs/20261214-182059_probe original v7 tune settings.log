@@ -1,0 +1,11 @@
+# cmd: .venv/bin/python -u provenance/probe_settings.py
+# cwd: /home/quail/Projects/chessbot
+# start: 2026-12-14T18:20:59.481741+11:00
+start val 0.054223 (original 0.054223)
+lr 1    l2 0      iter 100 val 0.053009   (original 0.053009)
+lr 1    l2 1e-07  iter 100 val 0.053395   (original 0.053009)
+lr 1    l2 1e-08  iter 100 val 0.053115   (original 0.053009)
+lr 2    l2 0      iter 100 val 0.052999   (original 0.053009)
+lr 0.5  l2 0      iter 100 val 0.053053   (original 0.053009)
+lr 1    l2 1e-06  iter 100 val 0.053771   (original 0.053009)
+# end: 2026-12-14T18:26:06.950425+11:00  exit 0
